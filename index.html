@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>URGENT NOTICE 🚨</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+
+            background: #FFD928;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 25px;
+
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        .card {
+            background: white;
+
+            border: 8px solid #111;
+
+            border-radius: 25px;
+
+            padding: 35px;
+
+            box-shadow: 12px 12px 0 #111;
+
+            text-align: center;
+
+            animation: appear 0.8s ease;
+        }
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+                transform: scale(0.8) rotate(-2deg);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1) rotate(0deg);
+            }
+
+        }
+
+        .warning {
+            font-size: 65px;
+
+            animation: shake 1.5s infinite;
+        }
+
+        @keyframes shake {
+
+            0%, 100% {
+                transform: rotate(0deg);
+            }
+
+            25% {
+                transform: rotate(-8deg);
+            }
+
+            75% {
+                transform: rotate(8deg);
+            }
+
+        }
+
+        h1 {
+            font-size: 50px;
+
+            margin: 10px 0 20px;
+
+            color: #111;
+        }
+
+        .headline {
+            font-size: 24px;
+
+            font-weight: bold;
+
+            margin-bottom: 25px;
+        }
+
+        .message {
+            font-size: 20px;
+
+            line-height: 1.6;
+
+            text-align: left;
+
+            margin-bottom: 25px;
+        }
+
+        .highlight {
+            background: #FFD928;
+
+            padding: 3px 8px;
+
+            font-weight: bold;
+
+            border-radius: 6px;
+        }
+
+        .secret-box {
+
+            background: #111;
+
+            color: white;
+
+            padding: 25px;
+
+            border-radius: 15px;
+
+            margin: 25px 0;
+
+            font-size: 22px;
+
+            font-weight: bold;
+        }
+
+        .reasons {
+
+            text-align: left;
+
+            background: #fff4a3;
+
+            border: 4px dashed #111;
+
+            padding: 20px;
+
+            border-radius: 15px;
+
+            margin: 25px 0;
+        }
+
+        .reasons h2 {
+
+            text-align: center;
+
+            margin-bottom: 15px;
+
+        }
+
+        .reasons p {
+
+            font-size: 18px;
+
+            margin: 12px 0;
+
+        }
+
+        .buttons {
+
+            margin-top: 30px;
+
+            position: relative;
+
+            min-height: 100px;
+
+        }
+
+        button {
+
+            padding: 18px 30px;
+
+            border: 4px solid #111;
+
+            border-radius: 12px;
+
+            font-size: 20px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: 0.2s;
+
+            margin: 8px;
+
+        }
+
+        .yes {
+
+            background: #52d273;
+
+        }
+
+        .yes:hover {
+
+            transform: scale(1.1) rotate(-2deg);
+
+        }
+
+        .no {
+
+            background: #ff5c5c;
+
+            position: relative;
+
+        }
+
+        .footer {
+
+            margin-top: 25px;
+
+            font-size: 14px;
+
+            font-weight: bold;
+
+        }
+
+        #response {
+
+            display: none;
+
+            margin-top: 25px;
+
+            padding: 20px;
+
+            background: #52d273;
+
+            border: 4px solid #111;
+
+            border-radius: 15px;
+
+            font-size: 24px;
+
+            font-weight: bold;
+
+        }
+
+        @media (max-width: 600px) {
+
+            h1 {
+
+                font-size: 36px;
+
+            }
+
+            .warning {
+
+                font-size: 50px;
+
+            }
+
+            .message {
+
+                font-size: 18px;
+
+            }
+
+            .card {
+
+                padding: 25px 18px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <div class="warning">🚨</div>
+
+            <h1>URGENT NOTICE</h1>
+
+            <p class="headline">
+                This message requires your immediate attention.
+            </p>
+
+
+            <div class="message">
+
+                <p>
+                    Since you have decided
+                    <span class="highlight">NOT to sell me your 
+motorcycle</span>,
+                    a decision I respect but will never emotionally 
+recover from...
+                </p>
+
+                <br>
+
+                <p>
+                    I have decided that you should join me on a
+                    <strong>completely unnecessary, highly suspicious,
+                    and probably amazing adventure.</strong>
+                </p>
+
+                <br>
+
+                <p>
+                    The hotel is booked.
+                    🏨
+                </p>
+
+                <p>
+                    The ferry tickets are booked.
+                    ⛴️
+                </p>
+
+                <p>
+                    Everything is handled.
+                    💳
+                </p>
+
+                <p>
+                    And the best part...
+                </p>
+
+            </div>
+
+
+            <div class="secret-box">
+
+                🎁 THE DESTINATION IS A SECRET 🎁
+
+                <br><br>
+
+                🤫 CLASSIFIED INFORMATION 🤫
+
+                <br><br>
+
+                You will find out when the adventure begins.
+
+            </div>
+
+
+            <div class="reasons">
+
+                <h2>Reasons You Should Come 😂</h2>
+
+                <p>✅ You will have fun.</p>
+
+                <p>✅ You will make unforgettable memories.</p>
+
+                <p>✅ You will get to go somewhere mysterious.</p>
+
+                <p>✅ I already did the annoying planning.</p>
+
+                <p>✅ You will not have to organize anything.</p>
+
+                <p>✅ You can tell people you went on a secret 
+mission.</p>
+
+                <p>✅ You might even forget about the motorcycle for a few 
+days.</p>
+
+                <p>❌ If you say no, I will probably ask again.</p>
+
+            </div>
+
+
+            <div class="message">
+
+                <p>
+
+                    Come with me.
+
+                    You will have fun.
+
+                    You will make memories.
+
+                    You will discover a secret destination.
+
+                    And most importantly...
+
+                </p>
+
+                <br>
+
+                <p>
+
+                    <strong>
+
+                        You will regret it more if you don't come.
+
+                    </strong>
+
+                    😌
+
+                </p>
+
+            </div>
+
+
+            <div class="buttons">
+
+                <button class="yes" onclick="acceptAdventure()">
+
+                    🎉 YES, I'M IN!
+
+                </button>
+
+
+                <button class="no" id="noButton" onmouseover="runAway()">
+
+                    ❌ NO
+
+                </button>
+
+            </div>
+
+
+            <div id="response">
+
+                🎉 EXCELLENT DECISION! 🎉
+
+                <br><br>
+
+                Your adventure has officially been accepted.
+
+                <br><br>
+
+                Prepare yourself.
+
+                The destination remains classified. 🤫
+
+            </div>
+
+
+            <div class="footer">
+
+                This website was created because apparently a normal 
+message was not dramatic enough.
+
+                😂
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        function acceptAdventure() {
+
+            document.getElementById("response").style.display = "block";
+
+            document.querySelector(".yes").textContent =
+                "🎉 ADVENTURE ACCEPTED 🎉";
+
+            window.scrollTo({
+
+                top: document.body.scrollHeight,
+
+                behavior: "smooth"
+
+            });
+
+        }
+
+
+        function runAway() {
+
+            const button = document.getElementById("noButton");
+
+            const x = Math.random() * 250 - 125;
+
+            const y = Math.random() * 150 - 75;
+
+            button.style.transform =
+                `translate(${x}px, ${y}px)`;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
